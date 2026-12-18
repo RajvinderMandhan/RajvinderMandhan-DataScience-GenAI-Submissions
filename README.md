@@ -2,7 +2,7 @@
 
 This repository contains all assignment notebooks, data analysis, and code developed for the Data Science & Generative AI module (IB2AD0) at Warwick Business School. Each assignment folder holds one completed Google Colab notebook, saved directly from Colab to GitHub, with its code, outputs and written interpretation.
 
-The notebooks follow the module from data preparation in pandas, through exploratory data analysis and classical machine learning, to neural networks in PyTorch and convolutional neural networks for image classification. The Assignments are completed in collaboration with AI tools.
+The notebooks follow the module from data preparation in pandas, through exploratory data analysis and classical machine learning, to neural networks in PyTorch and convolutional neural networks for image classification. The assignments were completed with AI assistance; I checked the outputs and wrote the interpretations myself.
 
 ## Table of Contents
 
